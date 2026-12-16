@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="api_rate_limited">Too many requests. Please wait before trying again. Diary edits remain saved on this device.</string>
+</resources>

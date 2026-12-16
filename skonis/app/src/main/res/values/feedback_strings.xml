@@ -1,0 +1,11 @@
+<resources>
+    <string name="explore_offline_account_hint">Explore is unavailable in offline mode. Sign in and switch to online mode to browse reviews and rankings.</string>
+    <string name="visit_public_status">Public visit</string>
+    <string name="visit_private_status">Private visit</string>
+    <string name="visit_private_info">Only you can see this visit. Enable publishing in the visit editor to share its notes, meals and photos in Explore.</string>
+    <string name="action_undo">Undo</string>
+    <string name="saved_removed_notice">Removed %1$s from Saved</string>
+    <string name="visit_saved_device">Saved on device</string>
+    <string name="visit_saved_synced">Synced</string>
+    <string name="visit_saved_waiting">Saved on device · Waiting to sync</string>
+</resources>

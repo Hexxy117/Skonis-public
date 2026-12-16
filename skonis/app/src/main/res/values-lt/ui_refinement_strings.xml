@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="ui_unrated">-</string>
+    <string name="ui_places">Vietos</string>
+    <string name="ui_category">Kategorija</string>
+    <string name="ui_from">Nuo</string>
+    <string name="ui_through">Iki</string>
+    <string name="ui_rating">Įvertinimas</string>
+    <string name="ui_price">Kaina</string>
+    <string name="ui_dish_review">Patiekalo atsiliepimas</string>
+    <string name="ui_review_unavailable">Šis atsiliepimas nebepasiekiamas.</string>
+    <string name="ui_map_help">Kaip naudotis žemėlapiu</string>
+    <string name="ui_remove_title">Ar tikrai?</string>
+    <string name="ui_remove_message">Pašalinti %1$s iš išsaugotų vietų? Apsilankymai, patiekalai ir nuotraukos liks.</string>
+</resources>

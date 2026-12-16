@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="bistro_xml_primary">#C8DCEB</color>
+    <color name="bistro_xml_surface">#18232D</color>
+    <color name="bistro_xml_ink">#F7F2E8</color>
+    <color name="bistro_xml_muted">#BDC8D0</color>
+    <color name="bistro_xml_rule">#726853</color>
+    <color name="bistro_xml_container">#2B4357</color>
+    <color name="bistro_xml_oncontainer">#F7F2E8</color>
+</resources>

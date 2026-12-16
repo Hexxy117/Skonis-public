@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="account_photos_pending">Diary changes are synced. Some photos are waiting to upload or download; they will be retried.</string>
+    <string name="sync_conflict_copy">Recovery copy from a sync conflict. Compare it with the original visit, keep the details you need, then delete this copy. It is private.</string>
+    <string name="sync_conflict_badge">Sync recovery copy</string>
+    <string name="explore_visited_date">Visited: %1$s</string>
+    <string name="explore_published_date">Published: %1$s</string>
+</resources>

@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="a11y_action_subject">%1$s: %2$s</string>
+    <string name="a11y_rating">Įvertinimas: %1$d iš 10</string>
+    <string name="a11y_photo_caption">%1$s. %2$s</string>
+    <string name="a11y_photo_description_label">Nuotraukos aprašymas (neprivaloma)</string>
+    <string name="a11y_place_photo_description_label">Restorano nuotraukų aprašymas (neprivaloma)</string>
+    <string name="a11y_photo_description_hint">Aprašykite, kas matoma, žmogui, kuris negali matyti nuotraukos. Paskelbus apsilankymą skiltyje „Atrask“, aprašymas bendrinamas kartu su nuotrauka.</string>
+    <string name="a11y_place_photo">Restorano nuotrauka %1$d iš %2$d, %3$s</string>
+    <string name="a11y_place_gallery">Restorano nuotraukos, %1$s</string>
+    <string name="a11y_gallery_photo">%1$s. Nuotrauka %2$d iš %3$d</string>
+    <string name="a11y_photo_loading">Nuotrauka įkeliama</string>
+    <string name="a11y_photo_viewer">Nuotraukų peržiūra</string>
+    <string name="a11y_account_language_settings">Paskyros ir kalbos nustatymai</string>
+    <string name="a11y_chart_summary">Įvertinimų istorija: %1$d įvertinti apsilankymai, nuo %2$s iki %3$s. Įvertinimai nuo %4$d iki %5$d iš 10. Kiekvieną įrašą perskaitysite pasirinkę reikšmių rodymą.</string>
+    <string name="a11y_chart_point">%1$s. Įvertinimas: %2$d iš 10</string>
+    <string name="a11y_places_list">Sąrašas</string>
+    <string name="a11y_places_empty">Nėra atitinkančių išsaugotų ar aplankytų vietų. Ieškokite kitu pavadinimu, ieškokite restoranų pasirinktoje srityje arba pridėkite vietą pagal adresą.</string>
+    <string name="a11y_address_unknown">Adresas neįrašytas</string>
+    <string name="a11y_add_by_address">Pridėti pagal adresą</string>
+    <string name="a11y_address_search_hint">Įveskite gatvę, miestą ir šalį. Prieš išsaugodami pasirinkite tinkamą adresą.</string>
+    <string name="a11y_find_address">Rasti adresą</string>
+    <string name="a11y_address_loading">Ieškoma atitinkančių adresų</string>
+    <string name="a11y_addresses_found">Rasta atitinkančių adresų: %1$d. Pasirinkite vieną.</string>
+    <string name="a11y_address_failed">Adreso rasti nepavyko. Patikrinkite jį arba bandykite prisijungę prie interneto.</string>
+    <string name="a11y_map_location_ready">Paieškos sritis perkelta į jūsų dabartinę vietą.</string>
+    <string name="a11y_map_description">Interaktyvus vietų žemėlapis. Sąraše pasieksite tas pačias išsaugotas ir aplankytas vietas be žemėlapio gestų.</string>
+    <string name="a11y_places_list_hint">Pasirinkite vietą sąraše, prieš ieškodami naujoje srityje pasirinkite savo vietos nustatymą arba pridėkite vietą pagal adresą.</string>
+    <string name="a11y_open_dish_review">Atverti patiekalo „%1$s“ apžvalgą</string>
+    <string name="a11y_filter_active">Filtras taikomas</string>
+    <string name="a11y_filter_inactive">Filtras netaikomas</string>
+</resources>

@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="map_status_saved">Saved</string>
+    <string name="map_status_visited">Visited</string>
+    <string name="map_status_both">Visited and saved</string>
+    <string name="map_status_new">Not yet visited</string>
+    <string name="map_search_local">Search your visited and saved places</string>
+    <string name="map_search_saved">Search saved places</string>
+    <string name="map_search_empty">No matching places in your list.</string>
+    <string name="map_saved_empty">No saved places yet. Browse the map and save somewhere you want to try.</string>
+    <string name="map_browse">Browse map</string>
+    <string name="map_browse_hint">Tap a place name, or long-press a location to add your own place.</string>
+    <string name="map_loading">Loading map…</string>
+    <string name="map_load_slow">The map is taking longer to load. Check your connection and Google Maps API key setup, then retry.</string>
+    <string name="map_key_missing">Google Maps setup is needed. Add your API key using the upgrade README, then rebuild the app.</string>
+    <string name="map_save_place">Save place</string>
+    <string name="map_remove_saved">Remove from saved</string>
+    <string name="map_record_visit">Record visit</string>
+    <string name="map_show_on_map">Show on map</string>
+    <string name="map_details">Details</string>
+    <string name="map_close_selection">Close</string>
+    <string name="map_restaurant_details">Restaurant details</string>
+    <string name="map_place_unavailable">This place is no longer available.</string>
+    <string name="map_visit_history">Visit history</string>
+    <string name="map_no_visits">No recorded visits here yet.</string>
+    <string name="map_visit_count">Recorded visits: %1$d</string>
+    <string name="map_dish_count">Dishes: %1$d</string>
+    <string name="map_choose_place">Choose place on map</string>
+    <string name="map_change_place">Change map place</string>
+    <string name="map_use_place">Use this place</string>
+    <string name="map_custom_place_title">Name this place</string>
+    <string name="map_custom_place_hint">Create a place at the location you selected. It will be added to your list when you save it or record a visit.</string>
+    <string name="map_address_label">Address or location note (optional)</string>
+    <string name="map_unlinked_visit">This visit has no map link. Choose a place to include it on the map.</string>
+    <string name="map_linked_visit">Linked to a map place.</string>
+    <string name="map_unlink_place">Remove map link</string>
+</resources>

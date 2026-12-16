@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="api_rate_limited">Per daug užklausų. Palaukite ir bandykite dar kartą. Dienoraščio pakeitimai lieka išsaugoti šiame įrenginyje.</string>
+</resources>

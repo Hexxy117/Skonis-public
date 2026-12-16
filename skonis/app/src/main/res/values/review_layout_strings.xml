@@ -1,0 +1,7 @@
+<resources>
+    <string name="explore_reviews_title">Reviews</string>
+    <string name="explore_review_count">Reviews: %1$s</string>
+    <string name="explore_demo_open">Preview Kaunas sample data</string>
+    <string name="explore_demo_exit">Exit sample preview</string>
+    <string name="explore_demo_notice">Sample preview: fictional restaurants and reviews. No data is published.</string>
+</resources>

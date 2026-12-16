@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="storage_loading">Įkeliami apsilankymai…</string>
+    <string name="storage_saving">Išsaugomi pakeitimai…</string>
+    <string name="storage_load_failed">Nepavyko įkelti apsilankymų. Bandykite dar kartą.</string>
+    <string name="storage_write_failed">Nepavyko išsaugoti pakeitimų. Bandykite dar kartą.</string>
+    <string name="storage_error_title">Pakeitimai neišsaugoti</string>
+    <string name="storage_retry">Bandyti dar kartą</string>
+    <string name="storage_ok">Gerai</string>
+</resources>

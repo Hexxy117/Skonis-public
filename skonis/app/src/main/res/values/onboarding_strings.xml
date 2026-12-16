@@ -1,0 +1,9 @@
+<resources>
+    <string name="welcome_title">Welcome to Skonis</string>
+    <string name="welcome_message">Sign in to sync your diary and use Explore, or choose offline mode for a diary stored on this device. Location is optional and centres the map and selects your Explore city.</string>
+    <string name="map_area_short">Search area</string>
+    <string name="map_location_short">Locate me</string>
+    <string name="map_address_short">Address</string>
+    <string name="publish_whole_visit">When enabled, your visit notes, overall rating, meals, meal ratings, prices and photos are public in Explore. City groups this restaurant into local feeds and rankings. It is filled from the linked map location when available; check or enter it if needed. Changes appear after sync. Turn this off to remove the visit from Explore.</string>
+    <string name="explore_offline_disabled">Explore requires signing in and online mode</string>
+</resources>

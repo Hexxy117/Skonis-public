@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="category_burgers">Mėsainiai</string>
+    <string name="category_pizza">Picos</string>
+    <string name="category_pasta">Makaronai</string>
+    <string name="category_sushi">Sušiai</string>
+    <string name="category_salads">Salotos</string>
+    <string name="category_soups">Sriubos</string>
+    <string name="category_desserts">Desertai</string>
+    <string name="category_drinks">Gėrimai</string>
+    <string name="category_none">Be kategorijos</string>
+    <string name="category_choose">Pasirinkite kategoriją</string>
+    <string name="category_search">Ieškokite arba įveskite naują kategoriją</string>
+    <string name="category_create">Pridėti kategoriją: %1$s</string>
+    <string name="category_use_existing">Naudoti esamą: %1$s</string>
+    <string name="category_field">Kategorija: %1$s</string>
+    <string name="category_all">Visos kategorijos</string>
+    <string name="category_filter">Filtruoti pagal kategoriją</string>
+    <string name="dish_choose">Pasirinkite patiekalą</string>
+    <string name="dish_search">Ieškoti šio restorano patiekalų</string>
+    <string name="dish_create_new">Naujas patiekalas</string>
+    <string name="dish_search_empty">Atitinkančių patiekalų nėra. Galite pridėti naują patiekalą.</string>
+    <string name="dish_name_exists">Toks patiekalas jau yra. Grįžkite ir pasirinkite jį iš patiekalų sąrašo.</string>
+    <string name="dish_shared_metadata_hint">Pavadinimas ir kategorija taikomi šiam patiekalui visuose apsilankymuose. Įvertinimas, pastaba, nuotrauka ir atsakymas apie pakartotinį užsakymą taikomi tik šiam apsilankymui.</string>
+    <string name="dish_restaurant_title">Ragauti patiekalai</string>
+    <string name="dish_restaurant_empty">Šiame restorane patiekalų dar neįrašėte.</string>
+    <string name="dish_filter_empty">Šiame restorane šios kategorijos patiekalų nėra.</string>
+    <string name="dish_view_visits">Apsilankymai</string>
+    <string name="dish_view_dishes">Patiekalai</string>
+    <string name="dish_latest_rating">Naujausias įvertinimas: %1$d/10</string>
+    <string name="dish_latest_unrated">Naujausias apsilankymas: neįvertinta</string>
+    <string name="dish_times_tried">Ragauta kartų: %1$d</string>
+    <string name="dish_history_title">Patiekalo istorija</string>
+    <string name="dish_history_empty">Šio patiekalo atsiliepimų nebėra.</string>
+    <string name="dish_open_visit">Atidaryti apsilankymą</string>
+</resources>

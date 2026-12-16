@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="photo_heading">Photo (optional)</string>
+    <string name="photo_choose">Choose photo</string>
+    <string name="photo_replace">Replace photo</string>
+    <string name="photo_remove">Remove</string>
+    <string name="photo_description">Dish photograph</string>
+    <string name="photo_of_dish">Photo of %1$s</string>
+    <string name="photo_unavailable">Photo unavailable</string>
+    <string name="photo_selection_failed">This photo could not be attached. Please choose it again or select another.</string>
+</resources>

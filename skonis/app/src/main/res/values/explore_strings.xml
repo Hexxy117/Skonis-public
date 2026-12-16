@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="explore_title">Explore</string>
+    <string name="explore_city">City</string>
+    <string name="explore_choose_city">Choose a city</string>
+    <string name="explore_no_cities">No reviews have been published yet.</string>
+    <string name="explore_empty">No published reviews in this city.</string>
+    <string name="explore_load_failed">Couldn’t load the city feed.</string>
+    <string name="explore_refresh">Refresh</string>
+    <string name="explore_more">Load more</string>
+    <string name="explore_choose_prompt">Choose a city to see recent reviews.</string>
+    <string name="explore_rating">%1$d/10</string>
+    <string name="explore_publish">Publish review to Explore</string>
+    <string name="explore_private">This visit is private.</string>
+    <string name="explore_publish_cloud_only">Switch to Cloud mode to publish. This visit is private.</string>
+    <string name="explore_publish_details">@string/publish_whole_visit</string>
+    <string name="explore_public_text">Public review</string>
+</resources>

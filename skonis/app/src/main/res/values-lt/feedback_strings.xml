@@ -1,0 +1,11 @@
+<resources>
+    <string name="explore_offline_account_hint">Dirbant neprisijungus „Atrask“ nepasiekiama. Prisijunkite ir pasirinkite internetinį režimą, kad matytumėte atsiliepimus bei reitingus.</string>
+    <string name="visit_public_status">Viešas apsilankymas</string>
+    <string name="visit_private_status">Privatus apsilankymas</string>
+    <string name="visit_private_info">Šį apsilankymą matote tik jūs. Norėdami dalintis pastabomis, patiekalais ir nuotraukomis skiltyje „Atrask“, įjunkite skelbimą apsilankymo redagavimo lange.</string>
+    <string name="action_undo">Atšaukti</string>
+    <string name="saved_removed_notice">%1$s pašalinta iš išsaugotų vietų</string>
+    <string name="visit_saved_device">Išsaugota įrenginyje</string>
+    <string name="visit_saved_synced">Sinchronizuota</string>
+    <string name="visit_saved_waiting">Išsaugota įrenginyje · Laukiama sinchronizavimo</string>
+</resources>

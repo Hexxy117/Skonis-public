@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="bistro_brand" translatable="false">skonis</string>
+    <string name="bistro_diary_tab">Diary</string>
+    <string name="bistro_average">Average</string>
+    <string name="bistro_latest_price">Latest price</string>
+    <string name="bistro_last_tried">Last tried</string>
+    <string name="bistro_rated_count">Rated reviews: %1$d</string>
+    <string name="bistro_price_missing">Not recorded</string>
+</resources>

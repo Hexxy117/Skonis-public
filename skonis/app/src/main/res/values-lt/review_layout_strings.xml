@@ -1,0 +1,7 @@
+<resources>
+    <string name="explore_reviews_title">Atsiliepimai</string>
+    <string name="explore_review_count">Atsiliepimai: %1$s</string>
+    <string name="explore_demo_open">Peržiūrėti Kauno pavyzdį</string>
+    <string name="explore_demo_exit">Uždaryti pavyzdį</string>
+    <string name="explore_demo_notice">Pavyzdys: išgalvoti restoranai ir atsiliepimai. Duomenys neskelbiami.</string>
+</resources>

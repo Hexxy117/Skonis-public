@@ -1,0 +1,29 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="account_title">Account</string>
+    <string name="account_back">Back to diary</string>
+    <string name="account_cloud_mode">Cloud mode · edits are saved on this device and synced when online</string>
+    <string name="account_offline_mode">Offline mode · diary stays on this device</string>
+    <string name="account_use_offline">Switch to offline mode</string>
+    <string name="account_use_cloud">Switch to cloud mode</string>
+    <string name="account_sync">Sync now</string>
+    <string name="account_syncing">Syncing…</string>
+    <string name="account_import">Import offline diary</string>
+    <string name="account_import_explanation">Copy your current offline visits, dishes, photos, categories, and saved places to this account? Your offline diary stays on this device.</string>
+    <string name="account_import_action">Copy to cloud diary</string>
+    <string name="account_cancel">Cancel</string>
+    <string name="account_unconfigured">Cloud mode is unavailable in this build.</string>
+    <string name="account_email">Email</string>
+    <string name="account_password">Password</string>
+    <string name="account_repeat_password">Repeat password</string>
+    <string name="account_sign_in">Sign in</string>
+    <string name="account_register">Create account</string>
+    <string name="account_have_account">I already have an account</string>
+    <string name="account_confirm_email">Check your email for a confirmation link, then return here to sign in.</string>
+    <string name="account_auth_failed">The account request failed. Check your details and connection, then try again.</string>
+    <string name="account_sync_failed">Sync is unavailable. Your edits are saved on this device.</string>
+    <string name="account_sign_in_again">Sign in again to resume syncing.</string>
+    <string name="account_synced">Diary is synced.</string>
+    <string name="cloud_title">Account</string>
+    <string name="cloud_sign_out">Sign out</string>
+</resources>

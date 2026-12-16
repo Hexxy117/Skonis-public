@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Activity host only: Compose still uses the existing SkonisTheme. -->
+    <style name="SkonisLocaleHostTheme" parent="Theme.AppCompat.DayNight.NoActionBar">
+        <item name="android:windowActionModeOverlay">true</item>
+        <item name="colorPrimary">@color/bistro_xml_primary</item>
+        <item name="colorAccent">@color/bistro_xml_primary</item>
+        <item name="android:colorAccent">@color/bistro_xml_primary</item>
+        <item name="android:fontFamily">@font/ibm_plex_sans_regular</item>
+        <item name="android:windowBackground">@color/bistro_xml_surface</item>
+    </style>
+</resources>

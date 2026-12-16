@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="ui_unrated">-</string>
+    <string name="ui_places">Places</string>
+    <string name="ui_category">Category</string>
+    <string name="ui_from">From</string>
+    <string name="ui_through">Through</string>
+    <string name="ui_rating">Rating</string>
+    <string name="ui_price">Price</string>
+    <string name="ui_dish_review">Dish review</string>
+    <string name="ui_review_unavailable">This review is no longer available.</string>
+    <string name="ui_map_help">How to use the map</string>
+    <string name="ui_remove_title">Are you sure?</string>
+    <string name="ui_remove_message">Remove %1$s from saved places? Your visits, dishes and photos will remain.</string>
+</resources>

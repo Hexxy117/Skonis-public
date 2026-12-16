@@ -1,0 +1,9 @@
+<resources>
+    <string name="welcome_title">Sveiki atvykę į Skonis</string>
+    <string name="welcome_message">Prisijunkite, kad sinchronizuotumėte dienoraštį ir naudotumėte „Atrask“, arba pasirinkite darbą neprisijungus šiame įrenginyje. Vieta neprivaloma: ji naudojama žemėlapiui ir „Atrask“ miestui parinkti.</string>
+    <string name="map_area_short">Ieškoti čia</string>
+    <string name="map_location_short">Mano vieta</string>
+    <string name="map_address_short">Adresas</string>
+    <string name="publish_whole_visit">Įjungus, apsilankymo pastabos, bendras įvertinimas, patiekalai, jų įvertinimai, kainos ir nuotraukos bus vieši skiltyje „Atrask“. Miestas naudojamas vietinėms apžvalgoms ir reitingams. Jei įmanoma, jis nustatomas pagal susietą žemėlapio vietą; patikrinkite arba įveskite jį. Pakeitimai rodomi po sinchronizavimo. Išjungus apsilankymas pašalinamas iš „Atrask“.</string>
+    <string name="explore_offline_disabled">„Atrask“ pasiekiama prisijungus ir pasirinkus internetinį režimą</string>
+</resources>

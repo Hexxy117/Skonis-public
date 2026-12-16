@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="price_label">Price (€), optional</string>
+    <string name="price_hint">Amount paid for this dish; use 12.50 or 12,50.</string>
+    <string name="price_error">Enter a non-negative amount with up to two decimal places.</string>
+    <string name="price_recorded">Price: %1$s</string>
+    <string name="price_latest">Latest price: %1$s</string>
+    <string name="average_dish">Average: %1$s/10 · %2$d rated reviews</string>
+    <string name="average_restaurant">Average: %1$s/10 · %2$d rated visits</string>
+    <string name="rating_history_title">Ratings over time</string>
+    <string name="rating_history_hint">One point per rated visit. Dish ratings are separate.</string>
+    <string name="rating_history_empty">Rate a visit to start your restaurant history.</string>
+    <string name="rating_history_one">One rated visit so far; more visits will show a trend.</string>
+    <string name="rating_chart_description">Restaurant ratings by visit date, scale 1 to 10</string>
+    <string name="rating_values_show">Show rating values</string>
+    <string name="rating_values_hide">Hide rating values</string>
+    <string name="discovery_title">Find a restaurant</string>
+    <string name="discovery_query">Name, cuisine or city (optional)</string>
+    <string name="discovery_radius">%1$d km</string>
+    <string name="discovery_search">Search</string>
+    <string name="discovery_search_area">Search this area</string>
+    <string name="discovery_my_location">My location</string>
+    <string name="discovery_locating">Locating</string>
+    <string name="discovery_location_denied">Location permission was declined. You can still move the map and search an area.</string>
+    <string name="discovery_location_unavailable">Location is unavailable. Enable device location or choose an area on the map.</string>
+    <string name="discovery_hint">An empty search finds nearby restaurants and cafés within the chosen radius. A name search favours this area but may find places farther away.</string>
+    <string name="discovery_setup">Restaurant discovery needs a configured API key and Places UI Kit enabled in Google Cloud. Manual map selection remains available.</string>
+    <string name="discovery_failed">Could not load places. Check your connection and try again. If this continues, check the Places UI Kit API and key restrictions.</string>
+    <string name="discovery_error_code">Service error code: %1$d</string>
+    <string name="discovery_empty">No places found. Try a larger radius, another area or a restaurant name.</string>
+    <string name="discovery_place_info">Place info and address</string>
+    <string name="discovery_diary_label">Give this place a name for your diary. The Google place remains linked; its live address is available in Place info. An optional address entered below is your own saved note.</string>
+    <string name="discovery_nearby">Nearby restaurants and cafés</string>
+    <string name="discovery_results_for">Results: %1$s · %2$d km area</string>
+</resources>

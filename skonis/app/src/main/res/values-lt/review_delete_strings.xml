@@ -1,0 +1,4 @@
+<resources>
+    <string name="delete_dish_review">Ištrinti atsiliepimą</string>
+    <string name="delete_dish_review_message">Ištrinti patiekalo „%1$s“ atsiliepimą kartu su įvertinimu, pastabomis ir nuotrauka? Apsilankymas ir kiti patiekalai liks. Jei apsilankymas viešas, „Atrask“ bus atnaujinta po sinchronizavimo.</string>
+</resources>

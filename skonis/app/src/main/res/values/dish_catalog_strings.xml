@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="category_burgers">Burgers</string>
+    <string name="category_pizza">Pizza</string>
+    <string name="category_pasta">Pasta</string>
+    <string name="category_sushi">Sushi</string>
+    <string name="category_salads">Salads</string>
+    <string name="category_soups">Soups</string>
+    <string name="category_desserts">Desserts</string>
+    <string name="category_drinks">Drinks</string>
+    <string name="category_none">Uncategorised</string>
+    <string name="category_choose">Choose category</string>
+    <string name="category_search">Search or enter a new category</string>
+    <string name="category_create">Add category: %1$s</string>
+    <string name="category_use_existing">Use existing: %1$s</string>
+    <string name="category_field">Category: %1$s</string>
+    <string name="category_all">All categories</string>
+    <string name="category_filter">Filter by category</string>
+    <string name="dish_choose">Choose a dish</string>
+    <string name="dish_search">Search dishes at this restaurant</string>
+    <string name="dish_create_new">New dish</string>
+    <string name="dish_search_empty">No matching dishes. You can add a new dish.</string>
+    <string name="dish_name_exists">This dish already exists. Go back and choose it from the dish list.</string>
+    <string name="dish_shared_metadata_hint">Name and category apply to this dish across visits. Rating, note, photo, and order-again answer apply only to this visit.</string>
+    <string name="dish_restaurant_title">Dishes tried</string>
+    <string name="dish_restaurant_empty">No dishes recorded at this restaurant yet.</string>
+    <string name="dish_filter_empty">No dishes in this category at this restaurant.</string>
+    <string name="dish_view_visits">Visits</string>
+    <string name="dish_view_dishes">Dishes</string>
+    <string name="dish_latest_rating">Latest rating: %1$d/10</string>
+    <string name="dish_latest_unrated">Latest visit: not rated</string>
+    <string name="dish_times_tried">Times tried: %1$d</string>
+    <string name="dish_history_title">Dish history</string>
+    <string name="dish_history_empty">No recorded reviews remain for this dish.</string>
+    <string name="dish_open_visit">Open visit</string>
+</resources>

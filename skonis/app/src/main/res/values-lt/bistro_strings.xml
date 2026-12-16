@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="bistro_brand" translatable="false">skonis</string>
+    <string name="bistro_diary_tab">Dienoraštis</string>
+    <string name="bistro_average">Vidurkis</string>
+    <string name="bistro_latest_price">Paskutinė kaina</string>
+    <string name="bistro_last_tried">Paskutinį kartą</string>
+    <string name="bistro_rated_count">Įvertintų atsiliepimų: %1$d</string>
+    <string name="bistro_price_missing">Nenurodyta</string>
+</resources>

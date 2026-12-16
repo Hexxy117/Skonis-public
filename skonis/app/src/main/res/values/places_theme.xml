@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="SkonisPlacesTheme" parent="PlacesMaterialTheme">
+        <item name="placesColorPrimary">@color/bistro_xml_primary</item>
+        <item name="placesColorSurface">@color/bistro_xml_surface</item>
+        <item name="placesColorOnSurface">@color/bistro_xml_ink</item>
+        <item name="placesColorOnSurfaceVariant">@color/bistro_xml_muted</item>
+        <item name="placesColorOutlineDecorative">@color/bistro_xml_rule</item>
+        <item name="placesColorButtonBorder">@color/bistro_xml_rule</item>
+        <item name="placesColorSecondaryContainer">@color/bistro_xml_container</item>
+        <item name="placesColorOnSecondaryContainer">@color/bistro_xml_oncontainer</item>
+        <item name="placesCornerRadius">6dp</item>
+        <item name="placesCornerRadiusCard">4dp</item>
+        <item name="placesCornerRadiusButton">4dp</item>
+        <item name="placesTextAppearanceBodySmall">@style/BistroProviderBodySmall</item>
+        <item name="placesTextAppearanceBodyMedium">@style/BistroProviderBodyMedium</item>
+        <item name="placesTextAppearanceTitleSmall">@style/BistroProviderTitle</item>
+        <item name="placesTextAppearanceHeadlineMedium">@style/BistroProviderHeading</item>
+        <item name="placesTextAppearanceDisplaySmall">@style/BistroProviderHeading</item>
+        <item name="placesTextAppearanceLabelMedium">@style/BistroProviderLabel</item>
+        <item name="placesTextAppearanceLabelLarge">@style/BistroProviderLabel</item>
+    </style>
+    <style name="BistroProviderBodySmall" parent="TextAppearance.MaterialComponents.Body2">
+        <item name="fontFamily">@font/ibm_plex_sans_regular</item>
+        <item name="android:fontFamily">@font/ibm_plex_sans_regular</item>
+        <item name="android:textSize">12sp</item>
+    </style>
+    <style name="BistroProviderBodyMedium" parent="BistroProviderBodySmall">
+        <item name="android:textSize">14sp</item>
+    </style>
+    <style name="BistroProviderTitle" parent="BistroProviderBodyMedium">
+        <item name="fontFamily">@font/roboto_slab_semibold</item>
+        <item name="android:fontFamily">@font/roboto_slab_semibold</item>
+        <item name="android:textSize">18sp</item>
+    </style>
+    <style name="BistroProviderHeading" parent="BistroProviderTitle">
+        <item name="android:textSize">23sp</item>
+    </style>
+    <style name="BistroProviderLabel" parent="BistroProviderBodyMedium">
+        <item name="fontFamily">@font/ibm_plex_sans_medium</item>
+        <item name="android:fontFamily">@font/ibm_plex_sans_medium</item>
+    </style>
+</resources>

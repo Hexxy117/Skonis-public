@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="core_language_settings">Kalbos nustatymai</string>
+    <string name="core_language_title">Programėlės kalba</string>
+    <string name="core_language_device">Naudoti įrenginio kalbą</string>
+    <string name="core_place_photos_title">Vietos nuotraukos (neprivaloma)</string>
+    <string name="core_place_photos_hint">Pridėkite šio apsilankymo aplinkos, meniu ar vietos nuotraukų. Braukite, kad pamatytumėte daugiau.</string>
+    <string name="core_add_place_photos">Pridėti vietos nuotraukų</string>
+    <string name="core_place_photo_description">Vietos nuotrauka %1$d</string>
+    <string name="core_remove_place_photo">Pašalinti nuotrauką %1$d</string>
+</resources>

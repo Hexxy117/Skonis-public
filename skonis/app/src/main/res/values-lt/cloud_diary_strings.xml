@@ -1,0 +1,29 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="account_title">Paskyra</string>
+    <string name="account_back">Grįžti į dienoraštį</string>
+    <string name="account_cloud_mode">Debesijos režimas · pakeitimai išsaugomi įrenginyje ir sinchronizuojami prisijungus prie interneto</string>
+    <string name="account_offline_mode">Režimas be interneto · dienoraštis saugomas šiame įrenginyje</string>
+    <string name="account_use_offline">Įjungti režimą be interneto</string>
+    <string name="account_use_cloud">Įjungti debesijos režimą</string>
+    <string name="account_sync">Sinchronizuoti dabar</string>
+    <string name="account_syncing">Sinchronizuojama…</string>
+    <string name="account_import">Importuoti vietinį dienoraštį</string>
+    <string name="account_import_explanation">Kopijuoti vietinius apsilankymus, patiekalus, nuotraukas, kategorijas ir išsaugotas vietas į šią paskyrą? Vietinis dienoraštis liks šiame įrenginyje.</string>
+    <string name="account_import_action">Kopijuoti į debesijos dienoraštį</string>
+    <string name="account_cancel">Atšaukti</string>
+    <string name="account_unconfigured">Šioje programėlės versijoje debesijos režimas nepasiekiamas.</string>
+    <string name="account_email">El. paštas</string>
+    <string name="account_password">Slaptažodis</string>
+    <string name="account_repeat_password">Pakartokite slaptažodį</string>
+    <string name="account_sign_in">Prisijungti</string>
+    <string name="account_register">Sukurti paskyrą</string>
+    <string name="account_have_account">Jau turiu paskyrą</string>
+    <string name="account_confirm_email">Patvirtinkite el. paštą naudodami gautą nuorodą ir grįžkite čia prisijungti.</string>
+    <string name="account_auth_failed">Paskyros užklausa nepavyko. Patikrinkite duomenis ir ryšį, tada bandykite dar kartą.</string>
+    <string name="account_sync_failed">Sinchronizuoti nepavyko. Pakeitimai išsaugoti šiame įrenginyje.</string>
+    <string name="account_sign_in_again">Prisijunkite dar kartą, kad galėtumėte tęsti sinchronizavimą.</string>
+    <string name="account_synced">Dienoraštis sinchronizuotas.</string>
+    <string name="cloud_title">Paskyra</string>
+    <string name="cloud_sign_out">Atsijungti</string>
+</resources>

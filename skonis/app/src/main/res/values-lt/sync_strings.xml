@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="account_photos_pending">Dienoraščio pakeitimai sinchronizuoti. Kai kurios nuotraukos laukia įkėlimo arba atsisiuntimo; bus bandoma dar kartą.</string>
+    <string name="sync_conflict_copy">Atkūrimo kopija po sinchronizavimo konflikto. Palyginkite ją su pradiniu apsilankymu, išsaugokite reikalingą informaciją ir ištrinkite šią kopiją. Ji privati.</string>
+    <string name="sync_conflict_badge">Sinchronizavimo atkūrimo kopija</string>
+    <string name="explore_visited_date">Apsilankyta: %1$s</string>
+    <string name="explore_published_date">Paskelbta: %1$s</string>
+</resources>

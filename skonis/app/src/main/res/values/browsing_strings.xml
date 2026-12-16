@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="nav_explore">Explore</string>
+    <string name="nav_explore_later">Explore — coming later</string>
+    <string name="browse_search">Search</string>
+    <string name="browse_all_places">All restaurants</string>
+    <string name="browse_place_filter">Filter by restaurant</string>
+    <string name="browse_any_answer">Any answer</string>
+    <string name="browse_from">From: %1$s</string>
+    <string name="browse_through">Through: %1$s</string>
+    <string name="browse_clear">Clear search and filters</string>
+    <string name="browse_dishes_empty">No dishes recorded yet. Use + to record a visit.</string>
+    <string name="browse_no_results">No matching records. Try another keyword or clear the filters.</string>
+    <string name="browse_edit_review">Edit this review</string>
+    <string name="browse_save_review">Save review</string>
+    <string name="address_add">Add address</string>
+    <string name="address_edit">Edit address</string>
+    <string name="address_save">Save address</string>
+    <string name="address_hint">Optional address or location description. It is shared across this restaurant’s records.</string>
+    <string name="gallery_open">View photo full screen</string>
+    <string name="gallery_close">Close</string>
+    <string name="gallery_position">%1$d of %2$d</string>
+    <string name="gallery_previous">Previous photo</string>
+    <string name="gallery_next">Next photo</string>
+    <string name="browse_any_date">Any date</string>
+    <string name="browse_visits_empty">No visits recorded yet. Use + to record a visit.</string>
+    <string name="browse_latest_answer_hint">This filter uses the latest review for each dish.</string>
+</resources>

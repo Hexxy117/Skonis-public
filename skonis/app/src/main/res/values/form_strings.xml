@@ -1,0 +1,4 @@
+<resources>
+    <string name="restaurant_entry_options">Pick a restaurant from the map or type a name</string>
+    <string name="restaurant_type_name">Type a name</string>
+</resources>

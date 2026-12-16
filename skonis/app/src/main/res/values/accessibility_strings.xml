@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="a11y_action_subject">%1$s: %2$s</string>
+    <string name="a11y_rating">Rating: %1$d out of 10</string>
+    <string name="a11y_photo_caption">%1$s. %2$s</string>
+    <string name="a11y_photo_description_label">Photo description (optional)</string>
+    <string name="a11y_place_photo_description_label">Describe these restaurant photos (optional)</string>
+    <string name="a11y_photo_description_hint">Describe what is visible for someone who cannot see the photo. This description is shared with the photo when you publish the visit to Explore.</string>
+    <string name="a11y_place_photo">Restaurant photo %1$d of %2$d, %3$s</string>
+    <string name="a11y_place_gallery">Restaurant photos, %1$s</string>
+    <string name="a11y_gallery_photo">%1$s. Photo %2$d of %3$d</string>
+    <string name="a11y_photo_loading">Photo loading</string>
+    <string name="a11y_photo_viewer">Photo viewer</string>
+    <string name="a11y_account_language_settings">Account and language settings</string>
+    <string name="a11y_chart_summary">Rating history: %1$d rated visits, from %2$s to %3$s. Ratings range from %4$d to %5$d out of 10. Use Show values to read each visit.</string>
+    <string name="a11y_chart_point">%1$s. Rating: %2$d out of 10</string>
+    <string name="a11y_places_list">List</string>
+    <string name="a11y_places_empty">No matching saved or visited places. Search another name, find restaurants in an area, or add a place by address.</string>
+    <string name="a11y_address_unknown">Address not recorded</string>
+    <string name="a11y_add_by_address">Add by address</string>
+    <string name="a11y_address_search_hint">Include street, city and country. Select the matching address before saving.</string>
+    <string name="a11y_find_address">Find address</string>
+    <string name="a11y_address_loading">Looking up matching addresses</string>
+    <string name="a11y_addresses_found">Found %1$d matching addresses. Select one.</string>
+    <string name="a11y_address_failed">Could not find that address. Check it or try again when connected.</string>
+    <string name="a11y_map_location_ready">Search area moved to your current location.</string>
+    <string name="a11y_map_description">Interactive places map. List view offers the same saved and visited places without map gestures.</string>
+    <string name="a11y_places_list_hint">Choose a place from the list, use My location before searching a new area, or add a place by address.</string>
+    <string name="a11y_open_dish_review">Open the review of %1$s</string>
+    <string name="a11y_filter_active">Filter active</string>
+    <string name="a11y_filter_inactive">Filter not applied</string>
+</resources>

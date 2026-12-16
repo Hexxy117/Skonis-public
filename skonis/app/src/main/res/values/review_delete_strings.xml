@@ -1,0 +1,4 @@
+<resources>
+    <string name="delete_dish_review">Delete review</string>
+    <string name="delete_dish_review_message">Delete the recorded review of %1$s, including its rating, notes and photo? The visit and its other dishes will remain. If the visit is public, Explore will update after sync.</string>
+</resources>

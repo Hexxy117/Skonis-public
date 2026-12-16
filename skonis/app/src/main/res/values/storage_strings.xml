@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="storage_loading">Loading your visits…</string>
+    <string name="storage_saving">Saving changes…</string>
+    <string name="storage_load_failed">Your visits could not be loaded. Please try again.</string>
+    <string name="storage_write_failed">Your changes could not be saved. Please try again.</string>
+    <string name="storage_error_title">Changes not saved</string>
+    <string name="storage_retry">Try again</string>
+    <string name="storage_ok">OK</string>
+</resources>

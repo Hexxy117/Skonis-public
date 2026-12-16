@@ -1,0 +1,21 @@
+# Generated files and caches
+build/
+.gradle/
+.kotlin/
+*.hprof
+
+# Local Android SDK paths and API keys
+local.properties
+secrets.properties
+
+# Android Studio settings
+.idea/
+*.iml
+
+# Signing keys
+*.jks
+*.keystore
+
+# Operating-system files
+.DS_Store
+Thumbs.db

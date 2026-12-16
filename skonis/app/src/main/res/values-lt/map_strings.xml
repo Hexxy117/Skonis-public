@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="map_status_saved">Išsaugota</string>
+    <string name="map_status_visited">Aplankyta</string>
+    <string name="map_status_both">Aplankyta ir išsaugota</string>
+    <string name="map_status_new">Dar neaplankyta</string>
+    <string name="map_search_local">Ieškoti aplankytų ir išsaugotų vietų</string>
+    <string name="map_search_saved">Ieškoti išsaugotų vietų</string>
+    <string name="map_search_empty">Jūsų sąraše atitinkančių vietų nėra.</string>
+    <string name="map_saved_empty">Išsaugotų vietų dar nėra. Žemėlapyje raskite ir išsaugokite vietą, kurią norėtumėte išbandyti.</string>
+    <string name="map_browse">Atidaryti žemėlapį</string>
+    <string name="map_browse_hint">Bakstelėkite vietos pavadinimą arba palaikykite paspaudę žemėlapį, kad pridėtumėte savo vietą.</string>
+    <string name="map_loading">Įkeliamas žemėlapis…</string>
+    <string name="map_load_slow">Žemėlapis įkeliamas ilgiau nei įprasta. Patikrinkite ryšį ir „Google Maps“ API rakto nustatymus, tada bandykite dar kartą.</string>
+    <string name="map_key_missing">Reikia nustatyti „Google Maps“. Pagal atnaujinimo README pridėkite API raktą ir iš naujo sukompiliuokite programėlę.</string>
+    <string name="map_save_place">Išsaugoti vietą</string>
+    <string name="map_remove_saved">Pašalinti iš išsaugotų</string>
+    <string name="map_record_visit">Įrašyti apsilankymą</string>
+    <string name="map_show_on_map">Rodyti žemėlapyje</string>
+    <string name="map_details">Informacija</string>
+    <string name="map_close_selection">Uždaryti</string>
+    <string name="map_restaurant_details">Restorano informacija</string>
+    <string name="map_place_unavailable">Ši vieta nebepasiekiama.</string>
+    <string name="map_visit_history">Apsilankymų istorija</string>
+    <string name="map_no_visits">Apsilankymų šioje vietoje dar neįrašėte.</string>
+    <string name="map_visit_count">Įrašyti apsilankymai: %1$d</string>
+    <string name="map_dish_count">Patiekalai: %1$d</string>
+    <string name="map_choose_place">Pasirinkti vietą žemėlapyje</string>
+    <string name="map_change_place">Pakeisti vietą žemėlapyje</string>
+    <string name="map_use_place">Naudoti šią vietą</string>
+    <string name="map_custom_place_title">Pavadinkite šią vietą</string>
+    <string name="map_custom_place_hint">Sukurkite vietą pasirinktame žemėlapio taške. Ji atsiras jūsų sąraše, kai ją išsaugosite arba įrašysite apsilankymą.</string>
+    <string name="map_address_label">Adresas ar vietos pastaba (neprivaloma)</string>
+    <string name="map_unlinked_visit">Apsilankymas nesusietas su žemėlapiu. Pasirinkite vietą, kad jis būtų rodomas žemėlapyje.</string>
+    <string name="map_linked_visit">Susieta su vieta žemėlapyje.</string>
+    <string name="map_unlink_place">Pašalinti žemėlapio sąsają</string>
+</resources>

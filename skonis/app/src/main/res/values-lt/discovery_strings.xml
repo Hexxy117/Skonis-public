@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="price_label">Kaina (€), neprivaloma</string>
+    <string name="price_hint">Už šį patiekalą sumokėta suma; įveskite 12,50 arba 12.50.</string>
+    <string name="price_error">Įveskite neneigiamą sumą su ne daugiau kaip dviem skaitmenimis po kablelio.</string>
+    <string name="price_recorded">Kaina: %1$s</string>
+    <string name="price_latest">Paskutinė kaina: %1$s</string>
+    <string name="average_dish">Vidurkis: %1$s/10 · įvertintų atsiliepimų: %2$d</string>
+    <string name="average_restaurant">Vidurkis: %1$s/10 · įvertintų apsilankymų: %2$d</string>
+    <string name="rating_history_title">Įvertinimai laikui bėgant</string>
+    <string name="rating_history_hint">Vienas taškas kiekvienam įvertintam apsilankymui. Patiekalų įvertinimai yra atskiri.</string>
+    <string name="rating_history_empty">Įvertinkite apsilankymą, kad pradėtumėte restorano įvertinimų istoriją.</string>
+    <string name="rating_history_one">Kol kas įvertintas vienas apsilankymas; daugiau apsilankymų parodys tendenciją.</string>
+    <string name="rating_chart_description">Restorano įvertinimai pagal apsilankymo datą, skalė nuo 1 iki 10</string>
+    <string name="rating_values_show">Rodyti įvertinimų reikšmes</string>
+    <string name="rating_values_hide">Slėpti įvertinimų reikšmes</string>
+    <string name="discovery_title">Rasti restoraną</string>
+    <string name="discovery_query">Pavadinimas, virtuvė arba miestas (neprivaloma)</string>
+    <string name="discovery_radius">%1$d km</string>
+    <string name="discovery_search">Ieškoti</string>
+    <string name="discovery_search_area">Ieškoti šioje vietovėje</string>
+    <string name="discovery_my_location">Mano vieta</string>
+    <string name="discovery_locating">Ieškoma</string>
+    <string name="discovery_location_denied">Leidimas nustatyti vietą nesuteiktas. Galite perkelti žemėlapį ir ieškoti vietovėje.</string>
+    <string name="discovery_location_unavailable">Vietos nustatyti nepavyko. Įjunkite vietos nustatymą arba pasirinkite vietovę žemėlapyje.</string>
+    <string name="discovery_hint">Tuščia paieška randa restoranus ir kavines pasirinktu spinduliu. Paieška pagal pavadinimą teikia pirmenybę šiai vietovei, bet gali rasti ir tolimesnių vietų.</string>
+    <string name="discovery_setup">Restoranų paieškai reikia sukonfigūruoto API rakto ir Google Cloud įjungto Places UI Kit. Rankinis pasirinkimas žemėlapyje išlieka galimas.</string>
+    <string name="discovery_failed">Vietų įkelti nepavyko. Patikrinkite interneto ryšį ir bandykite dar kartą. Jei problema kartojasi, patikrinkite Places UI Kit API ir rakto apribojimus.</string>
+    <string name="discovery_error_code">Paslaugos klaidos kodas: %1$d</string>
+    <string name="discovery_empty">Vietų nerasta. Padidinkite spindulį, pasirinkite kitą vietovę arba įveskite restorano pavadinimą.</string>
+    <string name="discovery_place_info">Vietos informacija ir adresas</string>
+    <string name="discovery_diary_label">Suteikite vietai pavadinimą savo dienoraštyje. Google vietos nuoroda išliks; jos adresą rasite vietos informacijoje. Toliau įvestas neprivalomas adresas bus jūsų išsaugotas užrašas.</string>
+    <string name="discovery_nearby">Netoliese esantys restoranai ir kavinės</string>
+    <string name="discovery_results_for">Rezultatai: %1$s · %2$d km vietovė</string>
+</resources>

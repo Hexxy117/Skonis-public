@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="explore_title">Atrasti</string>
+    <string name="explore_city">Miestas</string>
+    <string name="explore_choose_city">Pasirinkite miestą</string>
+    <string name="explore_no_cities">Dar nepaskelbta nė viena apžvalga.</string>
+    <string name="explore_empty">Šiame mieste paskelbtų apžvalgų nėra.</string>
+    <string name="explore_load_failed">Nepavyko įkelti miesto apžvalgų.</string>
+    <string name="explore_refresh">Atnaujinti</string>
+    <string name="explore_more">Įkelti daugiau</string>
+    <string name="explore_choose_prompt">Pasirinkite miestą ir peržiūrėkite naujausias apžvalgas.</string>
+    <string name="explore_rating">%1$d/10</string>
+    <string name="explore_publish">Paskelbti apžvalgą skiltyje „Atrasti“</string>
+    <string name="explore_private">Šis apsilankymas yra privatus.</string>
+    <string name="explore_publish_cloud_only">Norėdami paskelbti, įjunkite debesijos režimą. Šis apsilankymas yra privatus.</string>
+    <string name="explore_publish_details">@string/publish_whole_visit</string>
+    <string name="explore_public_text">Vieša apžvalga</string>
+</resources>

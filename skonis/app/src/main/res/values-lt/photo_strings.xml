@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="photo_heading">Nuotrauka (neprivaloma)</string>
+    <string name="photo_choose">Pasirinkti nuotrauką</string>
+    <string name="photo_replace">Pakeisti nuotrauką</string>
+    <string name="photo_remove">Pašalinti</string>
+    <string name="photo_description">Patiekalo nuotrauka</string>
+    <string name="photo_of_dish">Patiekalo „%1$s“ nuotrauka</string>
+    <string name="photo_unavailable">Nuotrauka nepasiekiama</string>
+    <string name="photo_selection_failed">Nepavyko pridėti šios nuotraukos. Pasirinkite ją dar kartą arba pasirinkite kitą.</string>
+</resources>

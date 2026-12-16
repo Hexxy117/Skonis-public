@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="explore_recent">Recent reviews</string>
+    <string name="explore_top">Top restaurants</string>
+    <string name="explore_use_location">Use my location</string>
+    <string name="explore_locating">Finding your city…</string>
+    <string name="explore_location_failed">Could not find your city. Choose a city manually or try location again.</string>
+    <string name="explore_choose_action">Choose</string>
+    <string name="explore_top_empty">No ranked restaurants in this city yet. A restaurant needs ratings from at least 3 different people. You can still browse recent reviews.</string>
+    <string name="explore_ranking_info">How rankings work</string>
+    <string name="explore_ranking_explanation">Only published restaurant ratings count. Each person contributes their latest published rated visit, across all dates. Restaurants need at least 3 different reviewers to qualify. Ranking scores balance their average with the platform average, initially weighted like 5 reviewers, so a few perfect ratings do not dominate. Older published reviews remain visible. Private diary entries never contribute.</string>
+    <string name="explore_weighted_score">Ranking score: %1$s/10</string>
+    <string name="explore_raw_average">Reviewer average: %1$s/10</string>
+    <string name="explore_reviewer_count">%1$d distinct reviewers</string>
+    <string name="explore_not_enough_ratings">Not enough ratings to rank yet</string>
+    <string name="explore_restaurant_empty">No public reviews remain for this restaurant.</string>
+    <string name="explore_restaurant_city_hint">The city where this restaurant is located. It is separate from your Explore browsing city.</string>
+</resources>

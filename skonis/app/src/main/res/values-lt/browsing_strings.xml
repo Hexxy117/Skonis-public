@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="nav_explore">Atrasti</string>
+    <string name="nav_explore_later">Atrasti — bus vėliau</string>
+    <string name="browse_search">Ieškoti</string>
+    <string name="browse_all_places">Visi restoranai</string>
+    <string name="browse_place_filter">Filtruoti pagal restoraną</string>
+    <string name="browse_any_answer">Visi atsakymai</string>
+    <string name="browse_from">Nuo: %1$s</string>
+    <string name="browse_through">Iki: %1$s</string>
+    <string name="browse_clear">Išvalyti paiešką ir filtrus</string>
+    <string name="browse_dishes_empty">Patiekalų dar nėra. Paspauskite + ir įrašykite apsilankymą.</string>
+    <string name="browse_no_results">Atitinkančių įrašų nėra. Pakeiskite paiešką arba išvalykite filtrus.</string>
+    <string name="browse_edit_review">Redaguoti šį atsiliepimą</string>
+    <string name="browse_save_review">Išsaugoti atsiliepimą</string>
+    <string name="address_add">Pridėti adresą</string>
+    <string name="address_edit">Redaguoti adresą</string>
+    <string name="address_save">Išsaugoti adresą</string>
+    <string name="address_hint">Neprivalomas adresas arba vietos aprašymas. Jis bendras visiems šio restorano įrašams.</string>
+    <string name="gallery_open">Rodyti nuotrauką visame ekrane</string>
+    <string name="gallery_close">Uždaryti</string>
+    <string name="gallery_position">%1$d iš %2$d</string>
+    <string name="gallery_previous">Ankstesnė nuotrauka</string>
+    <string name="gallery_next">Kita nuotrauka</string>
+    <string name="browse_any_date">Bet kuri data</string>
+    <string name="browse_visits_empty">Apsilankymų dar nėra. Paspauskite + ir įrašykite apsilankymą.</string>
+    <string name="browse_latest_answer_hint">Šis filtras naudoja naujausią kiekvieno patiekalo atsiliepimą.</string>
+</resources>

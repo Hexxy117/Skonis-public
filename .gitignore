@@ -1,0 +1,34 @@
+# Local configuration and signing material
+local.properties
+secrets.properties
+.env
+.env.*
+!.env.example
+*.jks
+*.keystore
+*.p12
+*.pfx
+*.pem
+*.key
+
+# Android Studio and Gradle
+.idea/
+.gradle/
+.kotlin/
+build/
+*.iml
+*.apk
+*.aab
+captures/
+.externalNativeBuild/
+.cxx/
+
+# Python, Supabase, and OS files
+.venv/
+__pycache__/
+.pytest_cache/
+*.py[cod]
+supabase/.temp/
+supabase/.branches/
+.DS_Store
+Thumbs.db

@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="explore_recent">Naujausios apžvalgos</string>
+    <string name="explore_top">Geriausi restoranai</string>
+    <string name="explore_use_location">Naudoti mano vietą</string>
+    <string name="explore_locating">Nustatomas miestas…</string>
+    <string name="explore_location_failed">Nepavyko nustatyti miesto. Pasirinkite miestą arba bandykite dar kartą.</string>
+    <string name="explore_choose_action">Pasirinkti</string>
+    <string name="explore_top_empty">Šiame mieste dar nėra reitinguojamų restoranų. Reikia bent 3 skirtingų žmonių įvertinimų. Galite peržiūrėti naujausias apžvalgas.</string>
+    <string name="explore_ranking_info">Kaip sudaromas reitingas</string>
+    <string name="explore_ranking_explanation">Skaičiuojami tik viešai paskelbti restoranų įvertinimai. Kiekvienas žmogus prisideda savo naujausio paskelbto įvertinto apsilankymo balu, neapribojant laikotarpio. Reitinguojami restoranai, turintys bent 3 skirtingus vertintojus. Jų vidurkis derinamas su platformos vidurkiu, kuriam pradžioje suteikiamas 5 vertintojų svoris, kad keli puikūs balai nenulemtų reitingo. Ankstesnės viešos apžvalgos lieka matomos. Privatūs dienoraščio įrašai neskaičiuojami.</string>
+    <string name="explore_weighted_score">Reitingo balas: %1$s/10</string>
+    <string name="explore_raw_average">Vertintojų vidurkis: %1$s/10</string>
+    <string name="explore_reviewer_count">Skirtingų vertintojų: %1$d</string>
+    <string name="explore_not_enough_ratings">Reitingui dar nepakanka įvertinimų</string>
+    <string name="explore_restaurant_empty">Šis restoranas nebeturi viešų apžvalgų.</string>
+    <string name="explore_restaurant_city_hint">Miestas, kuriame yra šis restoranas. Jis nepriklauso nuo naršymui pasirinkto miesto.</string>
+</resources>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="core_language_settings">Language settings</string>
+    <string name="core_language_title">App language</string>
+    <string name="core_language_device">Follow device language</string>
+    <string name="core_place_photos_title">Place photos (optional)</string>
+    <string name="core_place_photos_hint">Add photos of the atmosphere, menu, or place from this visit. Swipe to see more.</string>
+    <string name="core_add_place_photos">Add place photos</string>
+    <string name="core_place_photo_description">Place photo %1$d</string>
+    <string name="core_remove_place_photo">Remove photo %1$d</string>
+</resources>

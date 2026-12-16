@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Fixed brand colours also apply in dark mode on the launcher and startup screen. -->
+    <color name="skonis_brand_background">#FCF9F2</color>
+    <color name="skonis_brand_blue">#20374B</color>
+    <style name="SkonisStartingTheme" parent="SkonisLocaleHostTheme">
+        <item name="android:windowBackground">@drawable/skonis_starting_background</item>
+        <item name="android:statusBarColor">@color/skonis_brand_background</item>
+        <item name="android:navigationBarColor">@color/skonis_brand_background</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:windowLightNavigationBar">true</item>
+    </style>
+</resources>

@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="diary_title">Dienoraštis</string>
+    <string name="diary_empty">Čia matysite savo apsilankymus.</string>
+    <string name="add_visit">Pridėti apsilankymą</string>
+    <string name="map_title">Žemėlapis</string>
+    <string name="saved_title">Išsaugota</string>
+    <string name="visit_editor_title">Naujas apsilankymas</string>
+    <string name="restaurant_label">Restorano pavadinimas</string>
+    <string name="visit_date">Apsilankymo data: %1$s</string>
+    <string name="overall_rating_label">Bendras įvertinimas (1–10, neprivaloma)</string>
+    <string name="rating_error">Įveskite skaičių nuo 1 iki 10.</string>
+    <string name="visit_note_label">Ką verta prisiminti?</string>
+    <string name="save_visit">Išsaugoti apsilankymą</string>
+    <string name="back">Atgal</string>
+    <string name="discard_title">Atmesti pakeitimus?</string>
+    <string name="discard_message">Neišsaugoti pakeitimai bus prarasti.</string>
+    <string name="discard">Atmesti</string>
+    <string name="keep_editing">Tęsti redagavimą</string>
+    <string name="dishes_title">Patiekalai</string>
+    <string name="add_dish">Pridėti patiekalą</string>
+    <string name="dish_editor_title">Patiekalas</string>
+    <string name="dish_name_label">Patiekalo pavadinimas</string>
+    <string name="dish_rating_label">Patiekalo įvertinimas (1–10, neprivaloma)</string>
+    <string name="dish_note_label">Kas patiko arba nepatiko?</string>
+    <string name="order_again_question">Ar užsakytumėte dar kartą?</string>
+    <string name="order_again_summary">Užsakyti dar kartą: %1$s</string>
+    <string name="answer_yes">Taip</string>
+    <string name="answer_maybe">Galbūt</string>
+    <string name="answer_no">Ne</string>
+    <string name="add_to_visit">Pridėti prie apsilankymo</string>
+    <string name="update_dish">Atnaujinti patiekalą</string>
+    <string name="edit">Redaguoti</string>
+    <string name="remove">Pašalinti</string>
+    <string name="rating_value">%1$d/10</string>
+    <string name="visit_details_title">Apsilankymo informacija</string>
+    <string name="visit_unavailable">Šis apsilankymas nebepasiekiamas.</string>
+    <string name="overall_rating_title">Bendras įvertinimas</string>
+    <string name="notes_title">Pastabos</string>
+    <string name="not_rated">Neįvertinta</string>
+    <string name="no_dishes_recorded">Patiekalų neužregistruota.</string>
+    <string name="edit_visit_title">Redaguoti apsilankymą</string>
+    <string name="delete_visit">Ištrinti apsilankymą</string>
+    <string name="delete_visit_title">Ištrinti šį apsilankymą?</string>
+    <string name="delete_visit_message">Bus ištrinti ir šio apsilankymo patiekalų įrašai.</string>
+    <string name="cancel">Atšaukti</string>
+</resources>
